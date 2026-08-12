@@ -1,0 +1,8 @@
+body{background-color: #16161a; color: #f4f4f5;}
+h1{color: #991b1b;}
+h2{color: #f4f4f5;}
+h3{color: #e2c974;}
+p{color: #f4f4f5; line-height: 1; margin: 4px;}
+p.intro-text span{color: #e2c974; display: block;}
+hr{border: 0; border-top: 1px solid #52525b;}
+body, h1, h2, h3, p, p span{font-family: Arial, sans-serif; text-align: center;}
